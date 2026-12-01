@@ -134,7 +134,23 @@ npm run preview  # Preview production build
 3. **Try Admin Dashboard**: Login with admin credentials
 4. **Submit a Report**: Test the complete AI-powered workflow
 
-For full backend setup with Supabase, see [BACKEND_SETUP.md](./BACKEND_SETUP.md)
+For full backend setup with Supabase, see [BACKEND_SETUP.md](./BACKEND_SETUP.
+
+[SEMA_Technical_Documentation (1).docx](https://github.com/user-attachments/files/35656413/SEMA_Technical_Documentation.1.docx)
+[SEMA_Pitch_Deck_Team Sauti.pptx](https://github.com/user-attachments/files/35656420/SEMA_Pitch_Deck_Team.Sauti.pptx)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ---
 
